@@ -1,0 +1,18 @@
+KO – CLEAR DIVI CACHE (ADMIN BAR)
+****************************************
+
+DESCRIPTION
+****************************************
+ADDS A "CLEAR DIVI CACHE" MENU TO THE WORDPRESS ADMIN BAR.
+VISIBLE TO ADMINISTRATOR ROLE ONLY.
+
+FEATURES
+****************************************
+- CLEAR DIVI STATIC CSS FILE GENERATION
+- CLEAR BROWSER LOCAL STORAGE
+- CENTERED FLOATING MESSAGE (MIDDLE OF SCREEN)
+
+CHANGELOG
+****************************************
+1.1.3
+- CENTERED TOAST MESSAGE IN MIDDLE OF SCREEN
